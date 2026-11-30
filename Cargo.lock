@@ -1494,6 +1494,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "lzma-rust2"
+version = "0.26.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "4c7861572250348d13073a9035c6a83f3e583ec9a76a65ce92f338fe1107d8f5"
+dependencies = [
+ "sha2",
+]
+
+[[package]]
 name = "machine-uid"
 version = "0.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1747,7 +1756,7 @@ dependencies = [
  "itertools",
  "lazy_static",
  "libz-sys",
- "lzma-rust2",
+ "lzma-rust2 0.26.0",
  "machine-uid",
  "md-5",
  "mockito",
@@ -3722,7 +3731,7 @@ dependencies = [
  "getrandom 0.4.3",
  "indexmap",
  "libc",
- "lzma-rust2",
+ "lzma-rust2 0.25.0",
  "memchr",
  "nix 0.32.0",
  "ppmd-rust",
